@@ -1,25 +1,18 @@
 import type { Metadata, Viewport } from 'next'
 import Image from 'next/image'
-import { Oswald } from 'next/font/google'
 import { ArrowDownRight, ArrowRight, ArrowUpRight } from 'lucide-react'
 import { SiteHeader, type BrandLogo } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { StudioMotion } from '@/components/studio-motion'
 import { ScreenshotCarousel, type Slide } from '@/components/screenshot-carousel'
+import { oswald } from './fonts'
 import './armigames.css'
-
-const oswald = Oswald({
-  subsets: ['latin'],
-  weight: ['500', '600', '700'],
-  variable: '--font-oswald',
-  display: 'swap',
-})
 
 export const metadata: Metadata = {
   title: 'Armigames | Estudio de videojuegos de Effycent',
   description:
     'Armigames es el estudio de videojuegos de Effycent en Quito. Nuestro primer juego, Kayfabe: Vida de Luchador, sale pronto para Android y iPhone.',
-  alternates: { canonical: '/armigames' },
+  alternates: { canonical: '/armigames/' },
   openGraph: {
     title: 'Armigames | Juegos hechos en Ecuador',
     description: 'El estudio de videojuegos de Effycent. Primer juego: Kayfabe: Vida de Luchador.',
@@ -310,6 +303,7 @@ export default function ArmigamesPage() {
           { href: '#kayfabe', label: 'Kayfabe' },
           { href: '/', label: 'Effycent' },
           { href: NOTIFY, label: 'Contacto' },
+          { href: '/armigames/privacidad', label: 'Privacidad' },
         ]}
         legal={
           <>

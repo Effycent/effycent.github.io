@@ -1,4 +1,3 @@
-import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Archivo, JetBrains_Mono } from 'next/font/google'
 import { SmoothScroll } from '@/components/smooth-scroll'
@@ -20,7 +19,7 @@ const mono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://effycent.com'),
+  metadataBase: new URL('https://effycent.github.io'),
   title: 'Effycent | Estudio de software en Quito, Ecuador',
   description:
     'Estudio de producto en Quito. Creamos FanxArena y Effyone, y diseñamos herramientas digitales a medida. Escríbenos a info@effycent.com.',
@@ -56,7 +55,6 @@ export default function RootLayout({
         <a className="skip-link" href="#contenido">Saltar al contenido</a>
         <SmoothScroll />
         {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>
   )
