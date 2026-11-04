@@ -234,7 +234,7 @@ export default function ArmigamesPage() {
                 <li><span>Plataformas</span><span>Android y iPhone</span></li>
                 <li><span>Estado</span><span>Próximamente</span></li>
                 <li><span>Precio</span><span>Gratis, con compras opcionales</span></li>
-                <li><span>Edad</span><span>16+</span></li>
+                <li><span>Edad</span><span>13+</span></li>
               </ul>
             </div>
 
@@ -275,7 +275,8 @@ export default function ArmigamesPage() {
               <ul className="facts" data-reveal aria-label="Reglas de compras">
                 <li><span>Títulos, luchas e historia</span><span>Se ganan jugando</span></li>
                 <li><span>Cajas sorpresa</span><span>No hay</span></li>
-                <li><span>Anuncios</span><span>Solo si decides verlos</span></li>
+                <li><span>Videos con recompensa</span><span>Solo si decides verlos</span></li>
+                <li><span>Anuncio corto</span><span>Uno cada 30 minutos de juego</span></li>
                 <li><span>Partida guardada</span><span>En tu celular y en Google Play Juegos</span></li>
               </ul>
             </div>
