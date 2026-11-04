@@ -1,0 +1,108 @@
+/* ------------------------------------------------------------------
+   Armigames theme. Same studio system as Effycent (layout, rhythm,
+   components, motion); only the brand tokens and a few game pieces change.
+------------------------------------------------------------------- */
+.theme-ag {
+  --ink: #0a0a0a;
+  --ink-2: #151515;
+  --paper: #f1eee8;
+
+  --on-ink: #f4f2ee;
+  --on-ink-muted: #a29e97;
+  --on-paper: #111111;
+  --on-paper-muted: #5c5852;
+
+  --accent: #ff4757;         /* logo red, lifted for small text on black */
+  --accent-paper: #c8102e;   /* game red on paper */
+  --accent-fill: #c8102e;
+  --on-accent-fill: #ffffff;
+
+  --line-ink: rgba(244, 242, 238, 0.13);
+  --line-paper: rgba(17, 17, 17, 0.16);
+
+  --display-family: var(--font-oswald), 'Arial Narrow', Impact, sans-serif;
+  --display-stretch: 100%;
+  --display-weight: 700;
+  --display-case: uppercase;
+  --display-tracking: 0.005em;
+  --display-leading: 0.98;
+
+  --kf-gold: #d4a017;
+}
+.theme-ag .hero-title em { font-style: normal; }
+
+/* Header and footer marks */
+.brand-ag img { height: 44px; width: auto; }
+.site-footer .brand-ag-full img { height: auto; width: 96px; }
+
+/* Hero: same frame as Effycent; the logo takes the place of the photo */
+.ag-hero-bg {
+  background:
+    radial-gradient(ellipse 38% 60% at 80% 42%, rgba(244, 1, 28, 0.2), transparent 70%),
+    var(--ink);
+}
+.ag-hero-bg::after { display: none; }
+.ag-hero-split {
+  align-items: end;
+  display: grid;
+  gap: 32px;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.ag-hero-logo { height: auto; width: clamp(200px, 23vw, 320px); }
+
+/* Game 01 panel: Kayfabe lockup + app icon on the icon's own purple */
+.kf-panel {
+  align-items: center;
+  background: radial-gradient(ellipse 60% 90% at 72% 50%, #3b1a72 0%, #1a0b33 55%, #0d0618 100%);
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr auto;
+  padding: 0 clamp(24px, 6vw, 96px);
+}
+.kf-lockup { display: grid; }
+.kf-name {
+  color: #fff;
+  font-family: var(--font-oswald), Impact, sans-serif;
+  font-size: clamp(2.8rem, 8vw, 7.4rem);
+  font-weight: 700;
+  line-height: 0.9;
+  text-shadow: 0.045em 0.045em 0 var(--accent-fill);
+}
+.kf-sub {
+  color: var(--kf-gold);
+  font-family: var(--font-oswald), Impact, sans-serif;
+  font-size: clamp(0.85rem, 1.7vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  margin-top: 0.6em;
+}
+.kf-icon { border-radius: 22%; height: auto; width: clamp(110px, 20vw, 280px); }
+
+/* Game 02 placeholder: a slim slot, not a full banner */
+.ag-soon {
+  align-items: center;
+  aspect-ratio: auto;
+  height: clamp(120px, 14vw, 200px);
+  background: repeating-linear-gradient(135deg, transparent 0 14px, rgba(244, 242, 238, 0.03) 14px 15px), var(--ink-2);
+  border: 1px dashed var(--line-ink);
+  color: var(--on-ink-muted);
+  display: flex;
+  justify-content: center;
+}
+
+/* Kayfabe head: title + lead left, facts right */
+.ag-kayfabe-head { align-items: start; }
+.ag-kayfabe-lead { margin-top: 24px; }
+
+.theme-ag .contact .display-lg { max-width: 24ch; }
+
+/* Shop rules block under the steps */
+.ag-shop { align-items: start; margin: clamp(80px, 11vw, 140px) 0 0; }
+.ag-shop .lead { margin-top: 20px; }
+
+@media (max-width: 900px) {
+  .ag-hero-split { grid-template-columns: 1fr; }
+  .ag-hero-logo { grid-row: 1; width: 160px; }
+  .kf-panel { grid-template-columns: 1fr; justify-items: start; padding: 28px; }
+  .kf-icon { position: absolute; right: 20px; top: 20px; width: 72px; }
+}

@@ -1,0 +1,13 @@
+pmOnFail: ignore
+
+minimumReleaseAgeExclude:
+  - '@next/*'
+  - next
+
+# Force patched versions of transitive build-time packages (security advisories).
+overrides:
+  postcss: ^8.5.32
+  nanoid@<4: ^3.3.18
+  source-map-js: ^1.2.2
+  browserslist: ^4.28.7
+  baseline-browser-mapping: ^2.11.0
