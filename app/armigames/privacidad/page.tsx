@@ -62,7 +62,7 @@ export default function PrivacidadPage() {
           <p className="mono legal-kicker">Kayfabe: Vida de Luchador · Privacidad</p>
           <h1 className="display-lg">Política de privacidad de Kayfabe: Vida de Luchador</h1>
           <p className="mono legal-date">
-            Última actualización: <time dateTime="2026-11-04">4 de noviembre de 2026</time>
+            Última actualización: <time dateTime="2026-12-22">22 de diciembre de 2026</time>
           </p>
         </header>
 
@@ -104,7 +104,7 @@ export default function PrivacidadPage() {
 
           <section aria-labelledby="p4">
             <h2 id="p4"><span className="mono">04</span>Anuncios</h2>
-            <p>El Juego muestra dos tipos de anuncios, entregados por Google AdMob:</p>
+            <p>El Juego muestra dos tipos de anuncios, entregados por Google AdMob y, cuando AdMob no tiene un anuncio disponible, por Unity Ads:</p>
             <ul>
               <li>Videos con recompensa: solo cuando tú eliges ver un video a cambio de una recompensa.</li>
               <li>Un anuncio corto cada 30 minutos de juego: aparece cuando no estás en medio de una acción.</li>
@@ -116,6 +116,12 @@ export default function PrivacidadPage() {
               consentimiento antes. Puedes restablecer o desactivar el identificador de publicidad en los ajustes de tu
               dispositivo. Más información:{' '}
               <Ext href="https://policies.google.com/technologies/ads">policies.google.com/technologies/ads</Ext>.
+            </p>
+            <p>
+              Unity Ads (Unity Technologies) se usa como respaldo y puede recoger datos del mismo tipo: identificador de
+              publicidad, dirección IP, información del dispositivo e interacciones con los anuncios, para mostrarlos,
+              medirlos y prevenir fraude. Más información:{' '}
+              <Ext href="https://unity.com/legal/game-player-and-app-user-privacy-policy">unity.com/legal/game-player-and-app-user-privacy-policy</Ext>.
             </p>
           </section>
 
